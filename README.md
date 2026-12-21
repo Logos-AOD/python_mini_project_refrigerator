@@ -10,7 +10,7 @@
 
 **Направление:** Data Analyst
 
-**Email:** doroninoleg@yandex.ru
+**Email:** dt.l.por@yandex.ru
 
 **Telegram:** @Oleg7160
 
