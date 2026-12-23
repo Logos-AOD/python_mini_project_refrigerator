@@ -8,7 +8,7 @@
 
 **Автор:** Oleg Doronin ([@Logos-AOD](https://github.com/Logos-AOD))
 
-**Направление:** Data Analyst
+**Направление:** Data Engineering
 
 **Email:** dt.l.por@yandex.ru
 
